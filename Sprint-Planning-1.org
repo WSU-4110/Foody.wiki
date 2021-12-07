@@ -1,0 +1,8 @@
+* 10/19/21 - 10/28/21: Sprint 1 Planning
+
+* Objectives
+|Feature|Priority|Requirement Type|
+|FR1.  User Account Creation|1| Functional |
+|FR2. User Login|1| Functional |
+|FR3. User Logout|1| Functional |
+|NR3. Usability - Interface|3| Non-Functional |
