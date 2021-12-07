@@ -1,0 +1,12 @@
+* 11/1/21 - 12/2/21: Sprint 2 Planning
+
+* Objectives
+|Feature|Priority|Requirement Type|
+|FR5. Restaurant Search|1| Functional |
+|FR6. Restaurant Reviews Results|1| Functional |
+|FR7. Submit Review - Evaluate Restaurant|1| Functional |
+|FR8. Submit Review - Text Review|1| Functional |
+|FR9. Submit Review - Monetary Value Spent |1| Functional |
+|FR4. User Profile|2| Functional |
+|NR1. Security - Passwords are not sent in plain text| 3| Non-Functional |
+|NR2. Privacy - User information collected| 5 | Non-Functional |
