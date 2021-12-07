@@ -1,0 +1,13 @@
+* 12/3/21 - 12/13/21: Sprint 2 Planning
+
+* Objectives
+|Feature|Priority|Requirement Type|
+|FR14. Sort Search Results by Category | 1 | Functional |
+|FR12. Like and Dislike User Reviews| 1 | Functional |
+|FR10. Submit Review - Attach photos| 2 | Functional |
+|FR13. Delete Review | 2 | Functional |
+|FR15. Randomize Search Results| 3 | Functional |
+|FR4. User Profile|1| Functional |
+|FR11. View User’s Posted Reviews | 1 | Functional |
+|NR5. Availability - System Uptime| 5 | Non-Functional |
+|NR4. Performance - Search Results | 4 | Non-Functional |
