@@ -8,6 +8,8 @@
 
 **Meeting Details:**
 Discussed what issues we are having, what everyone is working on, what everyone is planning on doing 
+
+**Sprint 3 Progress:**
 # 10/26/21
 * Jordan
 * Edward
@@ -64,7 +66,7 @@ Discussed what issues we are having, what everyone is working on, what everyone 
 
 **Meeting Details:**
 Discussed what issues we are having, what everyone is working on, what everyone is planning on doing 
-**Sprint 3 Progress:**
+### **Sprint 3 Progress:**
 * Jordan - Finished Like and Dislike reviews, view restaurant ratings, sort by category, restaurant page view reviews, user reviews component
 * Nnamdi - Finished PR changes & refactored, started working on Randomize Search feature
 * Slav - Finished submit images for user reviews, working on displaying images on front-end 
