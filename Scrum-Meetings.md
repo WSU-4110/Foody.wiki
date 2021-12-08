@@ -9,7 +9,7 @@
 **Meeting Details:**
 Discussed what issues we are having, what everyone is working on, what everyone is planning on doing 
 
-**Sprint 3 Progress:**
+### **Sprint 1 Progress:**
 # 10/26/21
 * Jordan
 * Edward
@@ -20,6 +20,7 @@ Discussed what issues we are having, what everyone is working on, what everyone 
 
 **Meeting Details:**
 Discussed what issues we are having, what everyone is working on, what everyone is planning on doing 
+### **Sprint 1 Progress:**
 # 11/2/21
 * Jordan
 * Slav
@@ -29,6 +30,7 @@ Discussed what issues we are having, what everyone is working on, what everyone 
 
 **Meeting Details:**
 Discussed what issues we are having, what everyone is working on, what everyone is planning on doing 
+### **Sprint 2 Progress:**
 # 11/9/21
 * Jordan
 * Slav
@@ -38,6 +40,7 @@ Discussed what issues we are having, what everyone is working on, what everyone 
 
 **Meeting Details:**
 Discussed what issues we are having, what everyone is working on, what everyone is planning on doing 
+### **Sprint 2 Progress:**
 # 11/16/21
 * Jordan
 * Slav
@@ -47,6 +50,7 @@ Discussed what issues we are having, what everyone is working on, what everyone 
 
 **Meeting Details:**
 Discussed what issues we are having, what everyone is working on, what everyone is planning on doing 
+### **Sprint 2 Progress:**
 # 11/23/21
 * Jordan
 * Slav
@@ -56,6 +60,7 @@ Discussed what issues we are having, what everyone is working on, what everyone 
 
 **Meeting Details:**
 Discussed what issues we are having, what everyone is working on, what everyone is planning on doing 
+### **Sprint 3 Progress:**
 # 12/7/21
 **Contributors:**
 * Jordan
