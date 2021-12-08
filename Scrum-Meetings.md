@@ -1,27 +1,40 @@
 # 10/19/21
+**Contributors:**
 * Jordan
 * Slav
+* Nnamdi
 * Edward
 * Tanjim 
-* Nnamdi
-
 
 **Meeting Details:**
 Discussed what issues we are having, what everyone is working on, what everyone is planning on doing 
 
 ### **Sprint 1 Progress:**
+* Jordan - started working on Login, User Account Creation (Register), Home Page, Databases
+* Edward - Learning ReactJS, decided to work on User Profile Page functional requirement
+* Tanjim - Learning ReactJS, decided to work on User Profile Page functional requirement
+* Slav - Learning ReactJS, working on backend, databases 
+* Nnamdi - Learning ReactJS 
+
 # 10/26/21
+**Contributors:**
 * Jordan
-* Edward
-* Tanjim 
 * Slav
 * Nnamdi
-
+* Edward
+* Tanjim 
 
 **Meeting Details:**
 Discussed what issues we are having, what everyone is working on, what everyone is planning on doing 
 ### **Sprint 1 Progress:**
+* Jordan - finished Login, User Account Creation (Register), Home Page functional requirements, created database schema 
+* Slav - working on databases, backend code 
+* Nnamdi - Learning ReactJS, created .gitignore 
+* Edward - Learning ReactJS
+* Tanjim - Learning ReactJS
+
 # 11/2/21
+**Contributors:**
 * Jordan
 * Slav
 * Nnamdi
@@ -30,8 +43,16 @@ Discussed what issues we are having, what everyone is working on, what everyone 
 
 **Meeting Details:**
 Discussed what issues we are having, what everyone is working on, what everyone is planning on doing 
+
 ### **Sprint 2 Progress:**
+* Jordan - started working on hashing user password, storing user information, finishing home page, implementing search functional requirements
+* Slav - started developing submit review functional requirement 
+* Nnamdi - Working on user authentication using Recache 
+* Edward - started working on User profile page
+* Tanjim - started working on User profile page
+
 # 11/9/21
+**Contributors:**
 * Jordan
 * Slav
 * Nnamdi
@@ -40,8 +61,16 @@ Discussed what issues we are having, what everyone is working on, what everyone 
 
 **Meeting Details:**
 Discussed what issues we are having, what everyone is working on, what everyone is planning on doing 
+
 ### **Sprint 2 Progress:**
+* Jordan - still working on implementing hashing user password, search for restaurants, home page 
+* Slav - still working on submit reviews for restaurants 
+* Nnamdi - still working on user auth
+* Edward - still working on user profile page
+* Tanjim - still working on user profile page
+
 # 11/16/21
+**Contributors:**
 * Jordan
 * Slav
 * Nnamdi
@@ -50,8 +79,16 @@ Discussed what issues we are having, what everyone is working on, what everyone 
 
 **Meeting Details:**
 Discussed what issues we are having, what everyone is working on, what everyone is planning on doing 
+
 ### **Sprint 2 Progress:**
+* Jordan - finished user password hash, still working on search functionality, started reviewing Slav's PR for submit review 
+* Slav - finished submit review, submitted PR for submit review functional requirement 
+* Nnamdi - still working on user auth
+* Edward - still working on user profile page
+* Tanjim - still working on user profile page
+
 # 11/23/21
+**Contributors:**
 * Jordan
 * Slav
 * Nnamdi
@@ -60,7 +97,14 @@ Discussed what issues we are having, what everyone is working on, what everyone 
 
 **Meeting Details:**
 Discussed what issues we are having, what everyone is working on, what everyone is planning on doing 
-### **Sprint 3 Progress:**
+
+### **Sprint 2 Progress:**
+* Jordan - finished restaurant search functional requirement, finished PR review for submit reviews
+* Slav - refactoring submit review code from PR comments
+* Nnamdi - still working on user auth, almost done 
+* Edward - still working on user profile page
+* Tanjim - still working on user profile page
+
 # 12/7/21
 **Contributors:**
 * Jordan
