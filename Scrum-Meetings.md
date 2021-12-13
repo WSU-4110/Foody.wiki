@@ -11,8 +11,8 @@ Discussed what issues we are having, what everyone is working on, what everyone 
 
 ### **Sprint 1 Progress:**
 * Jordan - started working on Login, User Account Creation (Register), Home Page, Databases
-* Edward - Learning ReactJS, decided to work on User Profile Page functional requirement
-* Tanjim - Learning ReactJS, decided to work on User Profile Page functional requirement
+* Edward - Learning ReactJS, decided to work on User Profile Page functional requirement, setting up environment for tech stack
+* Tanjim - Learning ReactJS, decided to work on User Profile Page functional requirement, setting up environment for tech stack
 * Slav - Learning ReactJS, working on backend, databases 
 * Nnamdi - Learning ReactJS 
 
@@ -29,9 +29,9 @@ Discussed what issues we are having, what everyone is working on, what everyone 
 ### **Sprint 1 Progress:**
 * Jordan - finished Login, User Account Creation (Register), Home Page functional requirements, created database schema 
 * Slav - working on databases, backend code 
-* Nnamdi - Learning ReactJS, created .gitignore 
-* Edward - Learning ReactJS
-* Tanjim - Learning ReactJS
+* Nnamdi - created .gitignore 
+* Edward - Learning ReactJS, setting up environment for tech stack
+* Tanjim - Learning ReactJS, setting up environment for tech stack
 
 # 11/2/21
 **Contributors:**
@@ -47,7 +47,7 @@ Discussed what issues we are having, what everyone is working on, what everyone 
 ### **Sprint 2 Progress:**
 * Jordan - started working on hashing user password, storing user information, finishing home page, implementing search functional requirements
 * Slav - started developing submit review functional requirement 
-* Nnamdi - Working on user authentication using Recache 
+* Nnamdi - setting up environment for tech stack, decided to work on user authentication
 * Edward - started working on User profile page
 * Tanjim - started working on User profile page
 
